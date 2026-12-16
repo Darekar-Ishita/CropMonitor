@@ -1,0 +1,24 @@
+Metadata-Version: 2.4
+Name: crop-monitor-backend
+Version: 0.1.0
+Summary: Satellite-based crop health monitoring API
+Requires-Python: >=3.11
+Requires-Dist: fastapi>=0.115
+Requires-Dist: uvicorn[standard]>=0.34
+Requires-Dist: pydantic-settings>=2.7
+Requires-Dist: sqlalchemy>=2.0
+Requires-Dist: httpx>=0.28
+Requires-Dist: python-multipart>=0.0.20
+Provides-Extra: dev
+Requires-Dist: pytest>=8.3; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.24; extra == "dev"
+Provides-Extra: raster
+Requires-Dist: numpy>=2.1; extra == "raster"
+Requires-Dist: rasterio>=1.4; extra == "raster"
+Requires-Dist: shapely>=2.0; extra == "raster"
+Requires-Dist: pyproj>=3.7; extra == "raster"
+Requires-Dist: pystac-client>=0.8; extra == "raster"
+Provides-Extra: ml
+Requires-Dist: scikit-learn>=1.6; extra == "ml"
+Requires-Dist: pandas>=2.2; extra == "ml"
+Requires-Dist: scipy>=1.14; extra == "ml"

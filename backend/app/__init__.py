@@ -1,0 +1,1 @@
+"""CropMonitor backend package."""
